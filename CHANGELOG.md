@@ -2,6 +2,11 @@
 
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Les versions antérieures sont dans l'historique Git du dépôt.
 
+## 2026-11-21
+
+### Ajouté
+- Thalès : 4 nouveaux types de questions pour le théorème et 4 pour sa réciproque, tous avec un schéma (triangles emboîtés) : calcul d'une longueur, lampadaire et ombre, égalité à reconnaître ou à compléter, parallèles ou non, valeur pour que les droites soient parallèles, conclusion par la réciproque ou la contraposée.
+
 ## 2026-11-05
 
 ### Sécurité
